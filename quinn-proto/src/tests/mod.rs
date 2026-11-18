@@ -37,6 +37,7 @@ use util::*;
 
 mod ack_cancel;
 mod blocked_close;
+mod endpoint_cleanup;
 mod initial_chaos;
 mod pto_alarm;
 mod pto_clock;

@@ -39,6 +39,7 @@ use tracing_subscriber::EnvFilter;
 
 use super::{ClientConfig, Endpoint, EndpointConfig, RecvStream, SendStream, TransportConfig};
 
+mod endpoint_cleanup;
 mod io_failure;
 mod pto_write_block;
 mod pto_write_queue;

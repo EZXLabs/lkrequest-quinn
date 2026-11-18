@@ -406,6 +406,8 @@ impl Drop for EndpointDriver {
         // Drop all outgoing channels, signaling the termination of the endpoint to the associated
         // connections.
         endpoint.recv_state.connections.senders.clear();
+        // Existing waiters must be notified after the endpoint becomes idle.
+        self.0.shared.idle.notify_waiters();
     }
 }
 
